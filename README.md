@@ -1,4 +1,6 @@
 # Small Power Supply Board
+<img width="1068" height="602" alt="image" src="https://github.com/user-attachments/assets/fae7f17e-e0c9-41eb-8618-111bd490336a" />
+
 
 A compact, dual-output DC power supply PCB designed in KiCad. Takes a 12V input and provides **selectable 5V or 3.3V output** via jumper-configurable headers — ideal for powering microcontrollers, sensors, and other low-voltage electronics from a single wall adapter.
 
